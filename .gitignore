@@ -1,0 +1,27 @@
+# Data files (keep empty dataset/ skeleton via .gitkeep, ignore raw data)
+*.mat
+data_processed/
+results/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Logs
+*.log
+logs/
+# Model checkpoints (too large for git)
+checkpoints/
+
+# Environment
+.env
+
+# Local tool configs
+.claude/
+
+# Paper PDF (kept locally, not for release)
+PG_LLMs.pdf
+
+# Windows download artifacts
+*.Zone.Identifier
